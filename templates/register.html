@@ -1,17 +1,1 @@
-{% extends "base.html" %}
-{% block title %}Create account · TaskFlow{% endblock %}
-{% block content %}
-<section class="auth-card">
-  <p class="eyebrow">GET STARTED</p>
-  <h1>Create your account</h1>
-  <p class="muted">Your tasks are private to your account.</p>
-  <form method="post" class="stack">
-    <input type="hidden" name="_csrf_token" value="{{ csrf_token }}">
-    <label>Username<input name="username" autocomplete="username" required minlength="3" maxlength="30"></label>
-    <label>Password<input type="password" name="password" autocomplete="new-password" required minlength="8"></label>
-    <small>Use at least 8 characters.</small>
-    <button class="primary" type="submit">Create account</button>
-  </form>
-  <p class="switch">Already registered? <a href="{{ url_for('login') }}">Log in</a></p>
-</section>
-{% endblock %}
+{% extends "base.html" %}{% block title %}Register · TaskFlow{% endblock %}{% block content %}<section class="auth-card"><p class="eyebrow">GET STARTED</p><h1>Create your account</h1><form method="post" class="stack"><input type="hidden" name="_csrf_token" value="{{ csrf_token }}"><label>Username<input name="username" required minlength="3" maxlength="30"></label><label>Password<input type="password" name="password" required minlength="8"></label><small>Use at least 8 characters.</small><button class="primary">Create account</button></form><p class="switch">Already registered? <a href="{{ url_for('login') }}">Log in</a></p></section>{% endblock %}
